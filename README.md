@@ -6,7 +6,7 @@ MSG-2026 makes an optical illusion.
 
 Best viewed on a CRT. Depending on the viewing angle, the text
 appears to move vertically, horizontally or diagonally. The effect
-can change just by looking around the screen. 
+can change by looking around the screen. 
 
 The program itself only scrolls vertically.
 
@@ -22,7 +22,7 @@ The program itself only scrolls vertically.
 
 𝙱𝚎𝚜𝚝 𝚟𝚒𝚎𝚠𝚎𝚍 𝚘𝚗 𝚊 𝙲𝚁𝚃. 𝙳𝚎𝚙𝚎𝚗𝚍𝚒𝚗𝚐 𝚘𝚗 𝚝𝚑𝚎 𝚟𝚒𝚎𝚠𝚒𝚗𝚐 𝚊𝚗𝚐𝚕𝚎, 𝚝𝚑𝚎 𝚝𝚎𝚡𝚝
 𝚊𝚙𝚙𝚎𝚊𝚛𝚜 𝚝𝚘 𝚖𝚘𝚟𝚎 𝚟𝚎𝚛𝚝𝚒𝚌𝚊𝚕𝚕𝚢, 𝚑𝚘𝚛𝚒𝚣𝚘𝚗𝚝𝚊𝚕𝚕𝚢 𝚘𝚛 𝚍𝚒𝚊𝚐𝚘𝚗𝚊𝚕𝚕𝚢. 𝚃𝚑𝚎 𝚎𝚏𝚏𝚎𝚌𝚝
-𝚌𝚊𝚗 𝚌𝚑𝚊𝚗𝚐𝚎 𝚓𝚞𝚜𝚝 𝚋𝚢 𝚕𝚘𝚘𝚔𝚒𝚗𝚐 𝚊𝚛𝚘𝚞𝚗𝚍 𝚝𝚑𝚎 𝚜𝚌𝚛𝚎𝚎𝚗. 
+𝚌𝚊𝚗 𝚌𝚑𝚊𝚗𝚐𝚎 𝚋𝚢 𝚕𝚘𝚘𝚔𝚒𝚗𝚐 𝚊𝚛𝚘𝚞𝚗𝚍 𝚝𝚑𝚎 𝚜𝚌𝚛𝚎𝚎𝚗. 
 
 𝚃𝚑𝚎 𝚙𝚛𝚘𝚐𝚛𝚊𝚖 𝚒𝚝𝚜𝚎𝚕𝚏 𝚘𝚗𝚕𝚢 𝚜𝚌𝚛𝚘𝚕𝚕𝚜 𝚟𝚎𝚛𝚝𝚒𝚌𝚊𝚕𝚕𝚢.
 
